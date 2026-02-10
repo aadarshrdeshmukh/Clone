@@ -1,0 +1,152 @@
+.main-footer {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 100px 0;
+    display: flex;
+    justify-content: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.main-footer-container {
+    max-width: 1400px;
+    width: 100%;
+    padding: 0 60px;
+    display: flex;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+/* Left Section */
+.footer-left {
+    flex: 0 0 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+.logo-bracket {
+    color: #ffffff;
+    opacity: 0.9;
+}
+
+.language-selector {
+    background: #000000;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    padding: 10px 24px;
+    border-radius: 100px;
+    width: fit-content;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-copyright {
+    font-size: 11px;
+    line-height: 1.6;
+    color: #a1a1aa;
+    /* Zinc 400 */
+}
+
+.footer-address {
+    margin-top: 20px;
+    color: #ffffff;
+}
+
+.payment-methods {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.payment-label {
+    font-size: 11px;
+    color: #a1a1aa;
+}
+
+.payment-icons {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.p-icon {
+    font-size: 12px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-right: 15px;
+}
+
+.p-icon-row {
+    display: flex;
+    gap: 15px;
+}
+
+/* Grid Section */
+.footer-columns-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.footer-section {
+    margin-bottom: 48px;
+}
+
+.footer-section h4 {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0 0 20px 0;
+    color: #ffffff;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-section li {
+    font-size: 13px;
+    color: #a1a1aa;
+    /* Zinc 400 */
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.footer-section li:hover {
+    color: #ffffff;
+}
+
+@media (max-width: 1024px) {
+    .main-footer-container {
+        flex-direction: column;
+        padding: 0 40px;
+    }
+
+    .footer-columns-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-columns-grid {
+        grid-template-columns: 1fr;
+    }
+}

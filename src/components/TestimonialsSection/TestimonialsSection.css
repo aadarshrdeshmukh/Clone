@@ -1,0 +1,133 @@
+.testimonials-section {
+    background-color: #000000;
+    padding: 100px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.testimonials-container {
+    max-width: 1400px;
+    width: 100%;
+    padding: 0 60px;
+}
+
+.testimonials-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.testimonials-title {
+    color: #ffffff;
+    font-size: 52px;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: -0.02em;
+}
+
+.testimonials-nav {
+    display: flex;
+    gap: 16px;
+}
+
+.nav-btn {
+    background: transparent;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    opacity: 0.8;
+}
+
+.nav-btn:hover {
+    opacity: 1;
+    border-color: #ffffff;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.testimonials-grid {
+    display: flex;
+    gap: 24px;
+    overflow-x: hidden;
+    /* For actual slider logic we'd use carousel, but following clone style */
+}
+
+.testimonial-card {
+    flex: 0 0 400px;
+    /* Fixed width for cards */
+    background: #000000;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 380px;
+}
+
+.testimonial-quote {
+    color: #ffffff;
+    font-size: 18px;
+    line-height: 1.6;
+    font-weight: 500;
+    margin: 0;
+}
+
+.testimonial-footer {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 40px;
+}
+
+.testimonial-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #111111;
+}
+
+.testimonial-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.testimonial-name {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.testimonial-handle {
+    color: #a1a1aa;
+    /* Zinc 400 */
+    font-size: 14px;
+    font-weight: 500;
+}
+
+@media (max-width: 1024px) {
+    .testimonials-title {
+        font-size: 36px;
+    }
+
+    .testimonial-card {
+        flex: 0 0 320px;
+        padding: 30px;
+        min-height: 350px;
+    }
+
+    .testimonials-grid {
+        overflow-x: auto;
+        padding-bottom: 20px;
+    }
+
+    .testimonials-grid::-webkit-scrollbar {
+        display: none;
+    }
+}

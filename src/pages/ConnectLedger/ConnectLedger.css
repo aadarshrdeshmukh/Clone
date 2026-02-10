@@ -1,0 +1,366 @@
+.connect-ledger-page {
+    display: flex;
+    min-height: 100vh;
+    background: #111012;
+    color: #fff;
+}
+
+/* Left Sidebar */
+.connect-sidebar {
+    width: 280px;
+    background: #bbb4fa;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Center content vertically */
+    position: relative;
+    min-height: 100vh;
+}
+
+.sidebar-logo {
+    margin-bottom: 40px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.ledger-logo-sidebar {
+    width: 100px;
+    height: auto;
+}
+
+.sidebar-illustration {
+    flex: 1;
+    /* Take up remaining space */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.illustration-img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Main Content Area */
+.connect-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    padding: 0;
+    background: #1a1a1a;
+}
+
+/* Progress Bar Section */
+.progress-section {
+    width: 100%;
+    padding: 30px 0;
+    margin-bottom: 10px;
+    /* Reduced from 80px to remove excessive space */
+    display: flex;
+    justify-content: center;
+}
+
+.progress-track-wrapper {
+    position: relative;
+    width: 86%;
+    /* Consistent with the reference design's width */
+    height: 40px;
+    /* Provides space for the indicator box */
+    display: flex;
+    align-items: center;
+}
+
+.progress-line-track {
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: #333;
+    z-index: 1;
+}
+
+.progress-line-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    background: #fff;
+    z-index: 2;
+}
+
+.progress-indicator-box {
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+    padding: 2px 8px 2px 2px;
+    background: #fff;
+    border-radius: 4px;
+    z-index: 10;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+    pointer-events: none;
+    /* Make it "non-clickable" as requested */
+    white-space: nowrap;
+}
+
+.step-number {
+    background: #000;
+    color: #fff;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 2px;
+    margin-right: 8px;
+}
+
+.progress-label {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #444;
+}
+
+/* Content */
+.connect-content {
+    flex: 1;
+    padding: 0px 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.connect-title {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin: 0 0 30px 0;
+    color: #fff;
+}
+
+.connect-warning {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+    font-size: 14px;
+    color: #fff;
+    margin: 0 0 40px 0;
+    line-height: 1.6;
+}
+
+/* Toggle Switch */
+.wireless-toggle {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.toggle-container {
+    position: relative;
+    display: inline-block;
+    width: 50px;
+    height: 28px;
+}
+
+.toggle-input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.toggle-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #2a2a2a;
+    transition: 0.3s;
+    border-radius: 28px;
+    border: 1px solid #3a3a3a;
+}
+
+.toggle-slider:before {
+    position: absolute;
+    content: "";
+    height: 20px;
+    width: 20px;
+    left: 3px;
+    bottom: 3px;
+    background-color: #666;
+    transition: 0.3s;
+    border-radius: 50%;
+}
+
+.toggle-input:checked+.toggle-slider {
+    background-color: #3a3a3a;
+    border-color: #4a4a4a;
+}
+
+.toggle-input:checked+.toggle-slider:before {
+    transform: translateX(22px);
+    background-color: #fff;
+}
+
+.toggle-label {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+    font-size: 14px;
+    color: #ccc;
+    user-select: none;
+}
+
+/* Navigation Buttons */
+.connect-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 80px;
+    border-top: 1px solid #2a2a2a;
+}
+
+.nav-button {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+    font-size: 14px;
+    padding: 12px 28px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.back-btn {
+    background: transparent;
+    border: 1px solid #3a3a3a;
+    color: #888;
+}
+
+.back-btn:hover {
+    border-color: #4a4a4a;
+    color: #aaa;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.next-btn {
+    background: #3a3a3a;
+    border: 1px solid #3a3a3a;
+    color: #666;
+    cursor: not-allowed;
+}
+
+.next-btn.active {
+    background: #fff;
+    border: 1px solid #fff;
+    color: #111;
+    cursor: pointer;
+}
+
+.next-btn.active:hover {
+    background: #f0f0f0;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .connect-sidebar {
+        width: 220px;
+        padding: 30px 20px;
+    }
+
+    .connect-content {
+        padding: 50px 60px;
+    }
+
+    .connect-navigation {
+        padding: 30px 60px;
+    }
+
+    .sidebar-illustration svg {
+        width: 120px;
+        height: 150px;
+    }
+}
+
+@media (max-width: 768px) {
+    .connect-ledger-page {
+        flex-direction: column;
+    }
+
+    .connect-sidebar {
+        width: 100%;
+        padding: 20px;
+        flex-direction: row;
+        justify-content: space-between;
+        min-height: auto;
+    }
+
+    .sidebar-logo {
+        margin-bottom: 0;
+    }
+
+    .sidebar-illustration {
+        margin-top: 0;
+    }
+
+    .sidebar-illustration svg {
+        width: 80px;
+        height: 100px;
+    }
+
+    .connect-content {
+        padding: 40px 30px;
+    }
+
+    .connect-navigation {
+        padding: 30px;
+    }
+
+    .connect-title {
+        font-size: 24px;
+    }
+
+    .progress-line {
+        width: 80%;
+    }
+}
+
+@media (max-width: 480px) {
+    .connect-content {
+        padding: 30px 20px;
+    }
+
+    .connect-navigation {
+        padding: 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-button {
+        width: 100%;
+    }
+
+    .connect-title {
+        font-size: 20px;
+    }
+
+    .wireless-toggle {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .progress-line {
+        width: 90%;
+    }
+
+    .progress-label {
+        font-size: 10px;
+    }
+}

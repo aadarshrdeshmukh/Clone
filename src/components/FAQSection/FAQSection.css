@@ -1,0 +1,130 @@
+.faq-section {
+    background: radial-gradient(ellipse 100% 40% at 50% 50%, rgba(187, 180, 250, 0.15) 0%, rgba(0, 0, 0, 1) 75%);
+    /* Soft lavender glow using #bbb4fa */
+    color: #ffffff;
+    padding: 100px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.faq-container {
+    max-width: 1400px;
+    width: 100%;
+    padding: 0 60px;
+}
+
+.faq-header {
+    margin-bottom: 60px;
+}
+
+.faq-title {
+    font-size: 52px;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: -0.02em;
+}
+
+.faq-subtitle {
+    font-size: 20px;
+    color: #ffffff;
+    margin: 20px 0 0 0;
+    font-weight: 500;
+}
+
+.faq-content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    margin-top: 40px;
+}
+
+.faq-accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.faq-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 30px;
+    background: rgba(255, 255, 255, 0.03);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.faq-item:hover {
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.faq-item.active {
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.02) 100%);
+}
+
+/* Brushed light effect for active item */
+.faq-item.active::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 2px;
+    height: 100%;
+    background: #ffffff;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+.faq-question {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.faq-icon {
+    opacity: 0.6;
+    transition: transform 0.3s ease;
+}
+
+.faq-item.active .faq-icon {
+    transform: rotate(0deg);
+    opacity: 1;
+}
+
+.faq-answer-block {
+    font-size: 20px;
+    line-height: 1.6;
+    font-weight: 500;
+    color: #ffffff;
+}
+
+.faq-additional-info {
+    margin-top: 30px;
+    opacity: 1;
+}
+
+.faq-disclaimer {
+    margin-top: 100px;
+    font-size: 12px;
+    color: #a1a1aa;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    white-space: nowrap;
+    /* Force single line */
+}
+
+@media (max-width: 1024px) {
+    .faq-content-grid {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .faq-title {
+        font-size: 36px;
+    }
+
+    .faq-container {
+        padding: 0 40px;
+    }
+}
